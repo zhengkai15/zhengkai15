@@ -48,8 +48,8 @@
 
 <p align="left">
 <a href="https://github.com/gjy3035">
-  <img height="180em"  src="https://github-readme-stats-eight-theta.vercel.app/api?username=zhengkai15&show_icons=true&theme=vue&include_all_commits=true&count_private=true&width=400"/>
-  <img height="180em"  src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=zhengkai15&layout=compact&langs_count=8&theme=vue&count_private=true&width=400"/>
+  <img height="180em"  src="https://github-readme-stats-git-master-rickstaa.vercel.app/api?username=zhengkai15&show_icons=true&theme=vue&include_all_commits=true&count_private=true&width=400"/>
+  <img height="180em"  src="https://github-readme-stats-git-master-rickstaa.vercel.app/api/top-langs/?username=zhengkai15&layout=compact&langs_count=8&theme=vue&count_private=true&width=400"/>
 </a>
 </p>
 
