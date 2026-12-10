@@ -63,9 +63,7 @@
   <a href="https://scholar.google.com/citations?user=jEcc6tsAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
 </p>
 
-📄 **AirMPA** — *NeurIPS 2026* · [Poster](https://neurips.cc/virtual/2026/loc/sydney/poster/154614) · [arXiv](https://arxiv.org/abs/2610.25797) · [Code](https://github.com/yhWang0712/AirMPA)
-
-🥈 **Kaggle** — Gemma 4 Developer Agent: **Silver Medal** (Team Rank 45)
+🥈 **Kaggle** — Gemma 4 Developer Agent: **Silver Medal**
 
 
 
