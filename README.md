@@ -55,6 +55,22 @@
 
 
 
+## 🏆 Honors & Publication
+
+<p align="left">
+  <a href="https://neurips.cc/virtual/2026/loc/sydney/poster/154614"><img src="https://img.shields.io/badge/NeurIPS%202026-AirMPA-8A2BE2?style=for-the-badge" alt="NeurIPS 2026"/></a>
+  <a href="https://www.kaggle.com/"><img src="https://img.shields.io/badge/Kaggle-Silver%20Medal-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle Silver Medal"/></a>
+  <a href="https://scholar.google.com/citations?user=jEcc6tsAAAAJ"><img src="https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"/></a>
+</p>
+
+📄 **AirMPA: A Meteorology-to-Pollution Adapter for Global Air Quality Forecasting**
+Yiheng Wang, **Kai Zheng**, Yuetan Lin, et al. — *Advances in Neural Information Processing Systems (NeurIPS 2026)*
+[NeurIPS Poster](https://neurips.cc/virtual/2026/loc/sydney/poster/154614) · [arXiv:2610.25797](https://arxiv.org/abs/2610.25797) · [Code](https://github.com/yhWang0712/AirMPA)
+
+🥈 **Kaggle — Gemma 4 Developer Agent Competition** (hosted by Google): **Silver Medal**, Team Rank 45
+
+
+
 
 <!-- 
 ### 🍬 Awesome Repo
