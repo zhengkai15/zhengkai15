@@ -1,6 +1,6 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=110&section=header&text=ℋ𝒾,%20ℐ'𝓂%20Mantis%20Shrimp~🌱&fontColor=ffffff&fontSize=30&animation=fadeIn&fontAlignY=25)
 
-**Kai Zheng** — LLM Algorithm Engineer @ Ant Group · AI4Science · Diffusion / Flow Matching · RL Post-training
+🔭 Building LLM training-data infrastructure at Ant Group · 🌦️ Researching AI weather foundation models & multimodal generation
 
 <p align="left">
 <a href="https://github.com/zhengkai15">
