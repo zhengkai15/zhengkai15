@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Shrimp <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Shrimp.png" width="32" />
+# Hi, I'm Shrimp <img src="./assets/shrimp.jpg" width="40" />
 
 **AI4Science · Shanghai**
 
