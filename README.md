@@ -2,7 +2,7 @@
 
 # Hi, I'm Shrimp <img src="./assets/shrimp.jpg" width="40" />
 
-**AI4Science · Shanghai**
+**AI4Science**
 
 Building LLM training-data infrastructure and researching weather foundation models & multimodal generation.
 
@@ -17,7 +17,6 @@ Building LLM training-data infrastructure and researching weather foundation mod
 - 🌦️ Exploring **AI weather foundation models** and multimodal generation
 - 🔭 Building **LLM training-data infrastructure**
 - 🧪 Interested in turning scientific questions into practical, reproducible systems
-- 📍 Based in Shanghai
 
 ## Research & Honors
 
@@ -27,14 +26,6 @@ Building LLM training-data infrastructure and researching weather foundation mod
 | 2026 | **Kaggle ClimX** — 🥇 Gold Medal |
 | 2026 | **Gemma 4 Developer Agent** — 🥈 Silver Medal |
 
-<p align="center">
-  <a href="https://neurips.cc/virtual/2026/loc/sydney/poster/154614">
-    <img src="https://img.shields.io/badge/NeurIPS_2026-AirMPA-8A2BE2?style=for-the-badge" alt="NeurIPS 2026" />
-  </a>
-  <a href="https://www.kaggle.com/competitions/climx-main-track">
-    <img src="https://img.shields.io/badge/Kaggle-Gold_Medal-FFD700?style=for-the-badge&logo=kaggle&logoColor=black" alt="Kaggle Gold Medal" />
-  </a>
-</p>
 
 ## GitHub Overview
 
