@@ -22,7 +22,6 @@ Building LLM training-data infrastructure and researching weather foundation mod
 
 | Year | Achievement |
 | :--- | :--- |
-| 2026 | **NeurIPS · AirMPA** — Research poster |
 | 2026 | **Kaggle ClimX** — 🥇 Gold Medal |
 | 2026 | **Gemma 4 Developer Agent** — 🥈 Silver Medal |
 
