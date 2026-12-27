@@ -7,15 +7,15 @@
 Building LLM training-data infrastructure and researching weather foundation models & multimodal generation.
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=jEcc6tsAAAAJ)
-[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)](https://www.kaggle.com/kaizheng15)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/zhengkai15)
 
 </div>
 
 ## About
 
-- 🔭 Building **LLM training-data infrastructure**
 - 🌦️ Exploring **AI weather foundation models** and multimodal generation
+- 🔭 Building **LLM training-data infrastructure**
 - 🧪 Interested in turning scientific questions into practical, reproducible systems
 - 📍 Based in Shanghai
 
